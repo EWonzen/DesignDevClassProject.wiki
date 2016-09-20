@@ -3,9 +3,8 @@
 
 ## A back and forth battle of two players using shapes and collusions detection, audio elements, simple UI design elements
 
-SLAS Project
-
 12 Week Action Plan
+
 
 Week 1
 	Prototype Simple Game
