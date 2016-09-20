@@ -29,7 +29,7 @@ Week 7 -
 Week 8 -
 	10 Hours Learning IOS Appstore
 	Build In-App Purchase  
-Week 9 -  
+Week 9 - 
 	10 Hours Learning Marketing
 	Publish to Appstore  
 Week 10 -
