@@ -5,7 +5,7 @@
 
 ## 12 Week Action Plan
 
-Week 1  
+Week 1
 	Prototype Simple Game
 	10 Hours Learning Unity  
 Week 2
@@ -16,7 +16,7 @@ Week 3
 	Design UI Controls  
 Week 4
 	10 Hours Learning Multiplayer
-	Start 2nd Player
+	Start 2nd Player  
 Week 5
 	10 Hours Learning Globals
 	Start Leaderboard  
